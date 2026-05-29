@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inquire — Foundry Iron Works</title>
+<meta name="description" content="Start a project with Foundry Iron Works. Tell us about your railing, gate, fireplace, or hardware project and we'll come measure and propose.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav__logo">Foundry<em>Iron Works</em><small>Est. 1972</small></a>
+  <ul class="nav__menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html">The Work</a></li>
+    <li><a href="process.html">Process</a></li>
+    <li><a href="foundry.html">The Foundry</a></li>
+    <li><a href="inquire.html" class="nav__cta is-active">Inquire</a></li>
+  </ul>
+</nav>
+
+<header class="page-header page-header--centered">
+  <div class="container--narrow">
+    <span class="eyebrow">First reply within two business days</span>
+    <h1 class="page-header__title">Start a <em>project.</em></h1>
+    <p class="page-header__sub">Tell us about the address, the iron, and the timing. We'll be in touch to schedule a site visit. No fee for Charlotte sites; outside the metro we charge a small travel-only stipend.</p>
+  </div>
+</header>
+
+<!-- FORM -->
+<section class="section--dark">
+  <div class="container">
+    <form class="form">
+      <div class="form__row">
+        <div class="form__field">
+          <label for="name">Your name</label>
+          <input id="name" type="text" required>
+        </div>
+        <div class="form__field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="form__field">
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel">
+        </div>
+        <div class="form__field">
+          <label for="address">Project address</label>
+          <input id="address" type="text" placeholder="Street, neighborhood, city">
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label>Project type</label>
+        <div class="chips">
+          <button type="button" class="chip is-active">Railing</button>
+          <button type="button" class="chip">Gate</button>
+          <button type="button" class="chip">Fireplace</button>
+          <button type="button" class="chip">Hardware</button>
+          <button type="button" class="chip">Restoration</button>
+          <button type="button" class="chip">Other</button>
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label>Timeline</label>
+        <div class="chips">
+          <button type="button" class="chip">As soon as possible</button>
+          <button type="button" class="chip is-active">Within six months</button>
+          <button type="button" class="chip">Within a year</button>
+          <button type="button" class="chip">Just exploring</button>
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label for="budget">Budget tier</label>
+        <select id="budget">
+          <option value="">— Choose a range —</option>
+          <option>Under $4,000 (small hardware or repair)</option>
+          <option>$4,000 – $15,000 (single railing, gate, or hearth)</option>
+          <option>$15,000 – $40,000 (full-room or large gate)</option>
+          <option>$40,000 – $90,000 (multi-element commission)</option>
+          <option>$90,000+ (large estate or restoration)</option>
+          <option>Not sure — open to guidance</option>
+        </select>
+      </div>
+
+      <div class="form__field">
+        <label for="description">Describe the project</label>
+        <textarea id="description" rows="7" placeholder="What's the house? What's there now? What do you want? A few sentences is plenty — we'll ask follow-ups on the site visit."></textarea>
+      </div>
+
+      <div class="form__field">
+        <label for="referral">How did you hear about us?</label>
+        <input id="referral" type="text" placeholder="An architect, a neighbor, the Charlotte Observer, etc.">
+      </div>
+
+      <button type="submit" class="btn" style="justify-self: start;">Submit inquiry</button>
+
+      <p style="font-size: 12px; color: rgba(241,236,228,0.5); letter-spacing: 0.08em; margin-top: 12px; line-height: 1.6;">We read every inquiry and respond within two business days. If your project is time-sensitive, please call the shop directly at (704) 555-0173.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ALTERNATE CONTACT -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-head__title">Or just <em>call.</em></h2>
+      <p class="lead">The phone is answered Monday through Friday between 8am and 4pm by someone who works in the shop. Voicemails are returned the same day.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px;" class="contact-grid">
+      <div>
+        <span class="eyebrow eyebrow--rust">By phone</span>
+        <h3 style="font-family: var(--display); font-size: 32px; text-transform: uppercase; margin: 14px 0 12px; line-height: 1;">(704) 555-0173</h3>
+        <p style="color: var(--ash); font-size: 15px;">Mon – Fri · 8am – 4pm. The phone is on a desk five feet from the welding bay, so we may shout.</p>
+      </div>
+      <div>
+        <span class="eyebrow eyebrow--rust">By email</span>
+        <h3 style="font-family: var(--display); font-size: 28px; text-transform: uppercase; margin: 14px 0 12px; line-height: 1.1; word-break: break-word;">shop@<br>foundryironworks.com</h3>
+        <p style="color: var(--ash); font-size: 15px;">Read on Tuesday and Thursday mornings. Attach photos. Be brief.</p>
+      </div>
+      <div>
+        <span class="eyebrow eyebrow--rust">In person</span>
+        <h3 style="font-family: var(--display); font-size: 32px; text-transform: uppercase; margin: 14px 0 12px; line-height: 1;">421 N. Davidson</h3>
+        <p style="color: var(--ash); font-size: 15px;">Visits by appointment only — the bay door is closed and the forge is loud. We'll meet you out front.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PULL QUOTE -->
+<section class="pull">
+  <div class="container">
+    <blockquote class="pull__quote">"Iron carries <em>memory.</em> Every railing tells you who's lived there before."</blockquote>
+    <div class="pull__attribution">— Roy Reeves · Founder, 1973</div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <h3>Foundry<br><em>Iron Works</em></h3>
+        <p>Hand-forged architectural metalwork for Charlotte's historic homes. Three generations of smiths, working from the same NoDa shop since 1972.</p>
+      </div>
+      <div class="footer__col">
+        <h4>The Shop</h4>
+        <address class="footer__address">
+          421 N. Davidson St<br>
+          Charlotte, NC 28202<br>
+          By appointment only
+        </address>
+      </div>
+      <div class="footer__col">
+        <h4>The Work</h4>
+        <ul>
+          <li><a href="work.html">Portfolio</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="foundry.html">The Foundry</a></li>
+          <li><a href="inquire.html">Inquire</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="mailto:shop@foundryironworks.com">shop@foundryironworks.com</a></li>
+          <li><a href="tel:+17045550173">(704) 555-0173</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Foundry Iron Works · NC Lic. # 78114</span>
+      <span>Forged in Charlotte · Site by Sprinkle of Ginger</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
